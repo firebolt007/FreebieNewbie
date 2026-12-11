@@ -1,0 +1,50 @@
+name: 分享制作经验
+description: 补充实际制作案例
+title: '[制作经验] '
+body:
+- type: markdown
+  attributes:
+    value: 请勿提交个人隐私、订单号或无权公开的图片。投稿内容将公开，并按 CC BY 4.0 共享。
+- type: input
+  id: field-1
+  attributes:
+    label: 店铺名称及链接
+  validations:
+    required: true
+- type: input
+  id: field-2
+  attributes:
+    label: 制品与制作日期
+  validations:
+    required: true
+- type: textarea
+  id: field-3
+  attributes:
+    label: 尺寸、材质、工艺、数量及价格
+  validations:
+    required: false
+- type: textarea
+  id: field-4
+  attributes:
+    label: 实际制作反馈（可附有权公开的照片）
+  validations:
+    required: true
+- type: textarea
+  id: field-5
+  attributes:
+    label: 打样、周期、文件要求与售后
+  validations:
+    required: false
+- type: input
+  id: field-6
+  attributes:
+    label: 来源及利益关系
+  validations:
+    required: true
+- type: checkboxes
+  id: consent
+  attributes:
+    label: 投稿确认
+    options:
+    - label: 我有权公开提交这些内容，并同意 CC BY 4.0 许可。
+      required: true

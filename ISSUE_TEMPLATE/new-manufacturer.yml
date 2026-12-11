@@ -1,0 +1,50 @@
+name: 推荐厂家
+description: 推荐尚未收录的制品厂家
+title: '[厂家推荐] '
+body:
+- type: markdown
+  attributes:
+    value: 请勿提交个人隐私、订单号或无权公开的图片。投稿内容将公开，并按 CC BY 4.0 共享。
+- type: input
+  id: field-1
+  attributes:
+    label: 店铺名称
+  validations:
+    required: true
+- type: input
+  id: field-2
+  attributes:
+    label: 店铺链接
+  validations:
+    required: true
+- type: input
+  id: field-3
+  attributes:
+    label: 制品分类及工艺
+  validations:
+    required: true
+- type: textarea
+  id: field-4
+  attributes:
+    label: 起订量、打样、报价及其他信息
+  validations:
+    required: false
+- type: input
+  id: field-5
+  attributes:
+    label: 信息来源与核实日期
+  validations:
+    required: true
+- type: input
+  id: field-6
+  attributes:
+    label: 利益关系（无、有或未披露）
+  validations:
+    required: true
+- type: checkboxes
+  id: consent
+  attributes:
+    label: 投稿确认
+    options:
+    - label: 我有权公开提交这些内容，并同意 CC BY 4.0 许可。
+      required: true
