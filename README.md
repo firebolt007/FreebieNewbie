@@ -14,7 +14,7 @@
 
 ## 如何贡献
 
-- 选择1: 进入仓库的 **Issues → New issue**，写下你的经验，我会更新到页面里的。（推荐）
+- 选择1: 进入仓库的 **[Issues](https://github.com/firebolt007/FreebieNewbie/issues) → New issue** ，写下你的经验，我会更新到页面里的。（推荐）
 - 选择2：点进分类页面，右上角有个编辑按钮。进入编辑模式后，会出现提示和模版，按照模版来就行！完成后GitHub会为你自动生成一份描述。提交时有两个选项，选有Pull Request就行啦。
 
 
