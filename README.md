@@ -14,9 +14,9 @@
 
 ## 如何贡献
 
-- 不熟悉 GitHub：进入仓库的 **Issues → New issue**，选择厂家推荐、制作经验或信息纠错表单。
-- 熟悉 GitHub：直接编辑分类页面，提交 Pull Request。
-- 详细说明：[贡献指南](CONTRIBUTING.md) · [厂家记录模板](templates/manufacturer.md) · [制作经验模板](templates/experience.md)
+- 选择1: 进入仓库的 **Issues → New issue**，写下你的经验，我会更新到页面里的。（推荐）
+- 选择2：点进分类页面，右上角有个编辑按钮。进入编辑模式后，会出现提示和模版，按照模版来就行！完成后GitHub会为你自动生成一份描述。提交时有两个选项，选有Pull Request就行啦。
+
 
 ## 收录原则
 
